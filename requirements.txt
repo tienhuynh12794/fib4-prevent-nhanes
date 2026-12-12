@@ -1,0 +1,13 @@
+# Versions used when this package was tested (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+pyprevent==0.1.6
+scikit-learn==1.9.1
+pillow==13.0.0.post1
+
+# R components (only for src/revision/R11_prevent_uacr.R; not installed by pip)
+# R 4.3.3
+# preventr 0.12.2 (CRAN source archive; needs dplyr and ggplot2, see README, section Software)

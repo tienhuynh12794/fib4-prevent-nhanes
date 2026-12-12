@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code for: Fibrosis-4 index and PREVENT-based cardiac biomarker testing and statin recommendation tiers (NHANES 1999-2004)"
+type: software
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+authors:
+  - family-names: Huynh
+    given-names: Tien Manh
+    orcid: "https://orcid.org/0000-0002-8233-8202"
+  - family-names: Truong
+    given-names: Hong Hieu
+  - family-names: Ly
+    given-names: Sang Quang
+  - family-names: Tran
+    given-names: Khanh-Van Thi
+keywords:
+  - NHANES
+  - FIB-4
+  - PREVENT equations
+  - statin
+  - NT-proBNP
+  - survey-weighted analysis

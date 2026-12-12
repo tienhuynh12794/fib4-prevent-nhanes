@@ -213,7 +213,7 @@ Additional analyses added during revision (Supplementary Methods, Supplementary 
 If you use this code, please cite the article and the archived code.
 
 - Article: Huynh TM, Truong HH, Ly SQ, Tran KVT. Fibrosis-4 index and PREVENT-based cardiac biomarker testing and statin recommendation tiers (NHANES 1999-2004). [Journal, year, volume, pages, DOI: to be added on publication]
-- Code: Huynh TM, Truong HH, Ly SQ, Tran KVT. Analysis code for the article above, version 1.0.0. Zenodo. [DOI: to be added after archiving]
+- Code: Huynh TM, Truong HH, Ly SQ, Tran KVT. Analysis code for the article above, version 1.0.0. https://github.com/tienhuynh12794/fib4-prevent-nhanes
 
 See also `CITATION.cff`.
 

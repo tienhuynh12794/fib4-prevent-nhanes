@@ -1,0 +1,24 @@
+# Data (never commit NHANES files or linked mortality files)
+data/*
+!data/README.md
+*.xpt
+*.XPT
+*.dat
+
+# Outputs and intermediate files
+output/*
+!output/README.md
+*.pkl
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
